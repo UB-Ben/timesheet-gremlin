@@ -47,6 +47,8 @@ Hit your daily goal before it's due to shout and you get a well done instead. It
 
 Want it gone? Click the gremlin, or its icon in your menu bar, to send it away.
 
+It also knows about approved time off in Productive (holiday, sickness and so on): on a full day off it stays quiet, and part days off count towards your hours.
+
 It keeps quiet when Focus or Do Not Disturb is on, when your mic or camera is in use, and when your screen is locked. It waits and tries again for up to 2 hours.
 
 ## Settings
